@@ -1,0 +1,7 @@
+{
+    "public_key": "你的公钥地址",
+    "chain": "Solana",
+    "interval": 300,
+    "amount": 10,
+    "retry_interval": 30
+}
